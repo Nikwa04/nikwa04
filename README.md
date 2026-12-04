@@ -2,7 +2,7 @@
 
 # Hi, I'm Nikwa 👋
 
-### Aspiring Network Analyst | Cyber Security | Software Devlopment | Self-Taught Builder
+### Aspiring Network Analyst | Cyber Security | Data Science | Self-Taught Builder
 
 </div>
 
@@ -10,22 +10,22 @@
 
 ## About Me
 
-I'm currently pursuing a Diploma in Computer Networking while building a parallel path into software development through self-directed, project-based learning. I'm documenting my journey publicly as I go — from HTML and CSS through to JavaScript, Python, and beyond.
-
-I'm based in Bloemfontein, South Africa, and open to remote opportunities.
+I'm currently pursuing a Diploma in Computer Networking while building a parallel path into data science through self-directed, project-based learning. I'm documenting my journey publicly as I go — from Python, Bash and Powershell, through to SQL, Tableau, Power BI, and beyond.
 
 <br/>
 
 ## Currently Learning
 
 ```
-Phase 1: HTML & CSS Foundations
-Phase 2: JavaScript
-Phase 3: Python & SQL
-Phase 4: React
-```
+Phase 1: SQL
+Phase 2: Bash
+Phase 3: PowerShell
+Phase 4: C and C++
+Phase 5: Tableau
+Phase 6: Power BI
 
-I'm following a structured 12-month roadmap covering web fundamentals, scripting, data, and modern front-end frameworks, paired with certifications from freeCodeCamp, Coursera, and Cisco NetAcad.
+```
+<i>(Subject to change, I'm still finding my footing lol.)</i>
 
 <br/>
 
@@ -33,9 +33,9 @@ I'm following a structured 12-month roadmap covering web fundamentals, scripting
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/-SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=black)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
@@ -50,6 +50,7 @@ Pinned below — see each repository's README for a full project breakdown, incl
 
 <br/>
 
+<!--
 ## Certifications
 
 ```
@@ -58,7 +59,7 @@ Pinned below — see each repository's README for a full project breakdown, incl
 ```
 
 <br/>
-
+-->
 ## Connect With Me
 
 <div align="center">
