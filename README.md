@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm currently pursuing a Diploma in Computer Networking while building a parallel path into data science through self-directed, project-based learning. I'm documenting my journey publicly as I go — from Python, Bash and Powershell, through to SQL, Tableau, Power BI, and beyond.
+I'm currently pursuing a Diploma in Computer Networking while building a parallel path into cyber security and data science through self-directed, project-based learning. I'm documenting my journey publicly as I go — from Python, Bash and Powershell, through to SQL, Tableau, Power BI, and beyond.
 
 <br/>
 
